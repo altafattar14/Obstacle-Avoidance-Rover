@@ -1,0 +1,10 @@
+*.hex
+*.elf
+*.eep
+*.map
+build/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
